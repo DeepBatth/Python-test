@@ -1,2 +1,2 @@
 # Python-test
-This the the final project
+This is the final project
