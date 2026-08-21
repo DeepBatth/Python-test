@@ -9,7 +9,7 @@
 # print(f"Average Grade: {average_grade}")
 import csv
 
-with open('file_2.csv', mode='r') as file:
+with open('folder/file_2.csv', mode='r') as file:
     reader = csv.DictReader(file)
     grades = [float(row['Grades']) for row in reader]
 
